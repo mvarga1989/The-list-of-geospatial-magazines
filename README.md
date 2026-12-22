@@ -9,13 +9,13 @@
 - [**BIM Learning Center**](https://bimlearningcenter.com/)
 - [**CanadianGIS**](https://canadiangis.com/)
 - [**Coordinates**](https://mycoordinates.org/)
-- [**Directions mag**](https://www.directionsmag.com)
+- **Directions mag**
 - [**Drone Life**](https://dronelife.com/)
 - [**E-Periodica**](https://www.e-periodica.ch/)
 - [**Esri ArcNews**](https://www.esri.com/about/newsroom/arcnews)
 - [**geoconnexion**](https://www.geoconnexion.com/)
 - [**Geodaesie**](https://geodaesie.info/)
-- [**Geo-Info** (NL, Geomares)](https://www.geo-info.nl/)
+- **Geo-Info** (NL, Geomares)
 - [**Geomatik Schweiz**](https://www.geomatik.ch/)
 - [**Geomares-marketing**](https://geomares-marketing.com/)
 - [**Geospatial World**](https://www.geospatialworld.net/)
@@ -40,22 +40,22 @@
 - [**Point of Beginning**](https://www.pobonline.com/)
 - [**Professional Surveyor**, archive only – no longer published, succeeded by xyHt](https://xyht.com/professional-surveyor-magazine-archives)
 - [**Spatial Source**](https://www.spatialsource.com.au/)
-- [**Surveyor**](https://www.acsnsw.com.au/news/surveyor-magazine/)
+- **Surveyor**
 - [**swisstopo cadastre**, Fachzeitschrift für das schweizerische Katasterwesen](https://www.cadastre-manual.admin.ch/)
-- [**Velocity Magazine**](https://hexagonpositioning.com/tech-talk/velocity)
+- **Velocity Magazine**
 - [**XYHT**](https://www.xyht.com/)
 
 ## Educational video channels, in topics #digitaltwins, #realitycapture, #photogrammetry, #geodesy, #surveying
 
-- [**Leica Geosystems US & Canada**](https://www.youtube.com/@leicageoUSCAN)
-- [**Hexagon Manufacturing Intelligence**](https://www.youtube.com/@HexagonMetrology)
+- **Leica Geosystems US & Canada**
+- **Hexagon Manufacturing Intelligence**
 - [**3D survey**](https://www.youtube.com/@3Dsurvey)
-- [**Riegl Video Lab**](https://www.youtube.com/@rieglvideolab2099)
+- **Riegl Video Lab**
 - [**Lean Survey**](https://www.youtube.com/@leansurvey8212)
 
 ## Educational personal-websites
 - [**Prof. Dr. Cyrill Stachniss**](https://www.youtube.com/@CyrillStachniss)
-- [**Prof. Dr. Christoph Holst**, TU Munich](https://www.youtube.com/@holstsgeodesy7675)
+- **Prof. Dr. Christoph Holst**, TU Munich
 - [**Marcelo Santos**](https://www.youtube.com/@DrMarceloSantos)
 - [**Florent Poux**](https://www.youtube.com/@FlorentPoux)
 - [**Dr. Michael Lösler**](https://www.youtube.com/@derletztekick)
